@@ -1,0 +1,5 @@
+{
+  "name": "Consultor de Negócios IA da Missáo Design",
+  "description": "Uma aplicação que utiliza a API Gemini para fornecer consultoria estratégica e ajudar a melhorar o core business de uma empresa com base em sua URL.",
+  "requestFramePermissions": []
+}
